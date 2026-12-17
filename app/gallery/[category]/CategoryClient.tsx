@@ -8,8 +8,8 @@ type Tab = "work" | "catalog";
 const categoryMeta: Record<string, { label: string; labelEn: string; icon: string; accent: string; bg: string }> = {
   "interior-wood-alternative": { label: "بديل الخشب الداخلي", labelEn: "Interior Wood Alternative", icon: "🪵", accent: "#C9A84C", bg: "linear-gradient(135deg, #080806 0%, #0f0d08 40%, #14110a 100%)" },
   "paquet":                    { label: "الباركيه",             labelEn: "Parquet",                  icon: "🏠", accent: "#7EAFC9", bg: "linear-gradient(135deg, #060d10 0%, #0a1418 40%, #0d1c22 100%)" },
-  "shepherd-tv":               { label: "شيبرد TV",             labelEn: "Shepherd-TV",              icon: "📺", accent: "#A87EC9", bg: "linear-gradient(135deg, #090610 0%, #100c1a 40%, #15102a 100%)" },
-  "wood-plastic-composite":    { label: "الخشب البلاستيكي المركّب", labelEn: "Wood Plastic Composite", icon: "🌿", accent: "#7EC987", bg: "linear-gradient(135deg, #060a06 0%, #0a100a 40%, #0d160d 100%)" },
+  "shepherd-tv":               { label: "شيبورد و خلفيات التيفي",             labelEn: "Shepherd-TV",              icon: "📺", accent: "#A87EC9", bg: "linear-gradient(135deg, #090610 0%, #100c1a 40%, #15102a 100%)" },
+  "wood-plastic-composite":    { label: "بديل خشب خارجي WPC", labelEn: "Wood Plastic Composite", icon: "🌿", accent: "#7EC987", bg: "linear-gradient(135deg, #060a06 0%, #0a100a 40%, #0d160d 100%)" },
 };
 
 interface Props { category: string; catalogFiles: string[]; workImages: string[]; }
@@ -212,7 +212,7 @@ export default function CategoryClient({ category, catalogFiles, workImages }: P
                     </h3>
                     <p style={{ color: "var(--text-muted)", fontFamily: "Cairo, sans-serif", fontSize: "0.78rem", marginBottom: "1rem" }}>{file}</p>
                     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", paddingTop: "0.9rem", borderTop: `1px solid ${meta.accent}18` }}>
-                      <span style={{ color: meta.accent, fontSize: "0.8rem", fontFamily: "Cairo, sans-serif", fontWeight: 500 }}>عرض / تنزيل</span>
+                      <span style={{ color: meta.accent, fontSize: "0.8rem", fontFamily: "Cairo, sans-serif", fontWeight: 500 }}>عرض</span>
                       <div style={{
                         width: 32, height: 32, borderRadius: "8px",
                         background: hovered === idx+200 ? `linear-gradient(135deg, ${meta.accent}, ${meta.accent}BB)` : `${meta.accent}18`,
